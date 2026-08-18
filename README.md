@@ -1,0 +1,28 @@
+# Luméra Beauty Parlour
+
+A modern and elegant beauty parlour website designed to provide a smooth and visually appealing experience for customers.
+
+## Features
+
+- Responsive design for desktop and mobile
+- Beauty services showcase
+- Image gallery
+- Appointment booking form
+- Contact section
+- Opening hours
+- Modern and elegant UI
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Project Structure
+
+```text
+FUTURE_FS_03/
+├── images/
+├── index.html
+├── style.css
+└── script.js
