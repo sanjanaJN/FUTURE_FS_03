@@ -2,6 +2,10 @@
 
 A modern and elegant beauty parlour website designed to provide a smooth and visually appealing experience for customers.
 
+## Live Demo
+
+[Visit Luméra Beauty Parlour](https://gorgeous-gingersnap-3c00ee.netlify.app/)
+
 ## Features
 
 - Responsive design for desktop and mobile
@@ -17,7 +21,6 @@ A modern and elegant beauty parlour website designed to provide a smooth and vis
 - HTML5
 - CSS3
 - JavaScript
-  
 
 ## Project Structure
 
@@ -27,9 +30,3 @@ FUTURE_FS_03/
 ├── index.html
 ├── style.css
 └── script.js
-
-
-
-## Live Demo
-
-[Visit Luméra Beauty Parlour](https://gorgeous-gingersnap-3c00ee.netlify.app/)
